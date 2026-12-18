@@ -161,7 +161,7 @@ def chip_row(x: float, y: float, labels: list[str], t: dict, gap: float = 8, **k
 
 
 def status_pill(x: float, y: float, kind: str, t: dict) -> str:
-    label, color = {"live": ("LIVE", t["live"]), "design": ("IN DESIGN", t["accent"]),
+    label, color = {"live": ("LIVE", t["live"]), "building": ("IN DEVELOPMENT", t["accent"]),
                     "planning": ("PLANNING", t["idle"])}[kind]
     w = tw(label, "mono500", 10.5, 1.2) + 34
     pulse = ' class="pulse"' if kind == "live" else ""
@@ -221,7 +221,7 @@ def banner_svg(t: dict) -> str:
                  f'<rect x="{scx - sw / 2:.1f}" y="{by1 + 10:.1f}" width="{sw:.1f}" height="20" rx="5" fill="{t["accent"]}"/>'
                  + text(scx, by1 + 24, size_label, "mono", 11, anchor="middle", fill="#18181b"))
 
-    tagline = ["Designing and building products —", "from Figma to production."]
+    tagline = ["I design a product and build", "every layer of it."]
     left = (f'<circle cx="56" cy="63" r="4.5" fill="{t["accent"]}" class="pulse"/>'
             + text(70, 67.5, "PRODUCT ENGINEER · TASHKENT, UZ", "mono ink2", 12, ls=1.6)
             + selection
@@ -304,7 +304,7 @@ def banner_svg(t: dict) -> str:
             + cursor("agent", t["agent"], "AI agent", "#ffffff")
             + cursor("me", t["accent"], "Abduroziq", "#18181b"))
     return doc(w, h, f"{NAME} — Product Engineer",
-               "Designing and building products, from Figma to production. A design canvas with my name selected, "
+               "I design a product and build every layer of it. A design canvas with my name selected, "
                "an editor typing my stack and a deploy notification.", body, t, "".join(css))
 
 
@@ -332,7 +332,7 @@ def art_ecosystem(t: dict) -> str:
     """Karimov Academy: one hub, many products. Drawn in the academy's own black and gold."""
     c = KARIMOV
     cx, cy, rx, ry = 288, 76, 108, 36
-    nodes = [("CRM", 0), ("TASKS", 60), ("QUIZ", 120), ("LESSONS", 180), ("SITE", 240), ("CHATS", 300)]
+    nodes = [("SITE", 330), ("LEADS", 30), ("CABINET", 150), ("COURSES", 210)]
     out = [f'<defs><linearGradient id="kagold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{c["gold_light"]}"/>'
            f'<stop offset="0.5" stop-color="{c["gold"]}"/><stop offset="1" stop-color="{c["gold_dark"]}"/></linearGradient></defs>',
            f'<rect x="140" y="22" width="296" height="108" rx="16" fill="{c["bg"]}" stroke="{c["line"]}"/>',
@@ -356,7 +356,7 @@ def art_ecosystem(t: dict) -> str:
 
 def art_schedule(t: dict) -> str:
     c = TAVRYN
-    x0, y0, wd, ht = 168, 28, 252, 96
+    x0, y0, wd, ht = 184, 28, 252, 96
     out = [f'<rect x="{x0}" y="{y0}" width="{wd}" height="{ht}" rx="18" fill="{c["surface"]}"/>',
            text(x0 + 16, y0 + 24, "Today", "sans", 14, 700, fill=c["dark"]),
            text(x0 + wd - 16, y0 + 23, "THU 19", "mono", 9.5, anchor="end", ls=1.2, fill=c["ink2"])]
@@ -375,34 +375,20 @@ def art_schedule(t: dict) -> str:
     return "".join(out)
 
 
-def art_alert(t: dict) -> str:
-    x0, y0 = 150, 38
-    return (text(x0, 30, "OBS WIDGET", "mono muted", 9.5, ls=1.2)
-            + f'<g class="pop fb"><rect x="{x0}" y="{y0}" width="236" height="80" rx="16" fill="{t["card"]}" '
-              f'stroke="{t["accent"]}" stroke-width="1.5"/>'
-              f'<circle cx="{x0 + 38}" cy="{y0 + 40}" r="20" fill="{t["accent2"]}"/>'
-            + text(x0 + 38, y0 + 47, "A", "sans", 20, 700, anchor="middle", fill="#18181b")
-            + text(x0 + 70, y0 + 27, "Aziz sent", "sans ink2", 12, 500)
-            + text(x0 + 70, y0 + 51, "50 000 UZS", "sans ink", 21, 700)
-            + text(x0 + 70, y0 + 68, "“Great stream!”", "mono muted", 10.5) + "</g>"
-            + f'<g class="bob"><path d="M414,62 c-6,-8 -18,-4 -16,6 c2,8 16,16 16,16 c0,0 14,-8 16,-16 c2,-10 -10,-14 -16,-6 z" '
-              f'fill="{t["accent"]}"/></g>')
-
-
 PROJECTS = [
     {"slug": "payzone", "name": "Payzone", "status": "live", "art": art_coins,
      "desc": "Marketplace for game top-ups and in-game currency in Uzbekistan and the CIS.",
      "stack": ["FastAPI", "Next.js", "Kubernetes"]},
     {"slug": "karimov-academy", "name": "Karimov Academy Ecosystem", "status": "live", "art": art_ecosystem,
-     "desc": "Website, lead API and an in-house cabinet for a trading academy: CRM, tasks, chats, lessons and quizzes.",
+     "desc": "Website, lead API and an in-house cabinet for a trading academy.",
      "stack": ["NestJS", "Next.js", "PostgreSQL"]},
-    {"slug": "tavryn", "name": "TAVRYN", "status": "design", "art": art_schedule,
-     "desc": "A calm, premium planner for tasks, projects and your schedule. iOS first.",
+    {"slug": "tavryn", "name": "TAVRYN", "status": "building", "art": art_schedule,
+     "desc": "A calm planner for iOS, built in SwiftUI. The first release is about tasks.",
      "stack": ["Swift", "SwiftUI", "NestJS"]},
-    {"slug": "ezdonation", "name": "EzDonation", "status": "planning", "art": art_alert,
-     "desc": "Donations and real-time stream alerts for streamers in Uzbekistan.",
-     "stack": ["NestJS", "Next.js", "RabbitMQ"]},
 ]
+
+
+STATUS_TEXT = {"live": "live", "building": "in development"}
 
 
 def project_svg(p: dict, t: dict) -> str:
@@ -425,7 +411,7 @@ def project_svg(p: dict, t: dict) -> str:
             + text(26, 176, p["name"], "sans ink", 25, 700, ls=-0.5)
             + "".join(text(26, 202 + i * 20, line, "sans ink2", 14.5, 500) for i, line in enumerate(desc))
             + chip_row(26, 236, p["stack"], t))
-    return doc(w, h, p["name"], f'{p["name"]} — {p["desc"]} Status: {p["status"]}. Stack: {", ".join(p["stack"])}.',
+    return doc(w, h, p["name"], f'{p["name"]} — {p["desc"]} Status: {STATUS_TEXT[p["status"]]}. Stack: {", ".join(p["stack"])}.',
                body, t, css)
 
 
@@ -489,7 +475,7 @@ def footer_svg(t: dict) -> str:
 
 # --------------------------------------------------------------------------- live data
 
-REPOS = ["subagent-monitor", "bananapicsbot"]
+REPOS = ["bananapicsbot"]
 REPO_DESC: dict[str, str] = {}  # optional description overrides by repo name
 
 QUERY = """

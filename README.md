@@ -1,23 +1,24 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Jabborov Abduroziq — Product Engineer. Designing and building products, from Figma to production." src="assets/banner-light.svg" width="100%">
+  <img alt="Jabborov Abduroziq — Product Engineer. I design a product and build every layer of it." src="assets/banner-light.svg" width="100%">
 </picture>
 
 <p align="center">
   <a href="https://abduroziq.uz"><img alt="Website" src="https://img.shields.io/badge/abduroziq.uz-18181B?style=for-the-badge&logo=googlechrome&logoColor=E28413"></a>
-  <a href="mailto:blogchikuz@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=E28413"></a>
+  <a href="mailto:hello@abduroziq.uz"><img alt="Email" src="https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=E28413"></a>
   <a href="https://t.me/JabborovAbduroziq"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-18181B?style=for-the-badge&logo=telegram&logoColor=E28413"></a>
-  <a href="https://www.linkedin.com/in/blogchik"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI0UyODQxMyIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+"></a>
+  <a href="https://www.linkedin.com/in/jabborovabduroziq"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI0UyODQxMyIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+"></a>
   <a href="https://x.com/JabborovsTwit"><img alt="X" src="https://img.shields.io/badge/X-18181B?style=for-the-badge&logo=x&logoColor=E28413"></a>
 </p>
 
 ### About
 
-I'm a product engineer from Tashkent. I take products from the first sketch in Figma to a running system in production: interfaces and design systems, web apps, backends, infrastructure and Telegram bots.
+I'm a product engineer from Tashkent. I design a product and build every layer of it: interfaces, web apps, backends, infrastructure, Telegram bots and, lately, iOS.
 
-- Building and running **[Payzone](https://payzone.uz)** — microservices on FastAPI, Next.js and Kubernetes
-- Designing **TAVRYN**, a calm planner for iOS, and learning Swift and SwiftUI along the way
-- Working with AI agents every day, and building tools for them, like [subagent-monitor](https://github.com/blogchik/subagent-monitor)
+- Running the engineering of **[Payzone](https://payzone.uz)**
+- Building **TAVRYN**, a calm planner for iOS, in SwiftUI
+- I use AI agents actively, but I'm not a vibe coder. I decide, they build: the architecture, the plan and the yes before each release are mine
+- Writing in English and Uzbek about how this work actually goes, on [abduroziq.uz/blog](https://abduroziq.uz/blog/)
 - Open to interesting product collaborations
 
 ### What I'm building
@@ -29,27 +30,19 @@ I'm a product engineer from Tashkent. I take products from the first sketch in F
   </picture></a>
   <a href="https://karimovacademy.uz"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/project-karimov-academy-dark.svg">
-    <img alt="Karimov Academy Ecosystem — website, lead API and an in-house cabinet for a trading academy: CRM, tasks, chats, lessons and quizzes. Live. NestJS, Next.js, PostgreSQL." src="assets/project-karimov-academy-light.svg" width="49%">
+    <img alt="Karimov Academy Ecosystem — website, lead API and an in-house cabinet for a trading academy. Live. NestJS, Next.js, PostgreSQL." src="assets/project-karimov-academy-light.svg" width="49%">
   </picture></a>
 </p>
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/project-tavryn-dark.svg">
-    <img alt="TAVRYN — a calm, premium planner for tasks, projects and your schedule. In design. Swift, SwiftUI, NestJS." src="assets/project-tavryn-light.svg" width="49%">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/project-ezdonation-dark.svg">
-    <img alt="EzDonation — donations and real-time stream alerts for streamers in Uzbekistan. Planning. NestJS, Next.js, RabbitMQ." src="assets/project-ezdonation-light.svg" width="49%">
+    <img alt="TAVRYN — a calm planner for iOS, built in SwiftUI. The first release is about tasks. In development. Swift, SwiftUI, NestJS." src="assets/project-tavryn-light.svg" width="49%">
   </picture>
 </p>
 
 ### Open source
 
 <p>
-  <a href="https://github.com/blogchik/subagent-monitor"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blogchik/blogchik/output/repo-subagent-monitor-dark.svg">
-    <img alt="subagent-monitor — Claude Code mod with a live side panel for running subagents" src="https://raw.githubusercontent.com/blogchik/blogchik/output/repo-subagent-monitor-light.svg" width="49%">
-  </picture></a>
   <a href="https://github.com/blogchik/bananapicsbot"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blogchik/blogchik/output/repo-bananapicsbot-dark.svg">
     <img alt="bananapicsbot — Telegram bot for AI image generation with payments, referrals and an admin panel" src="https://raw.githubusercontent.com/blogchik/blogchik/output/repo-bananapicsbot-light.svg" width="49%">
@@ -83,7 +76,7 @@ I'm a product engineer from Tashkent. I take products from the first sketch in F
 <p align="center">
   <a href="https://www.behance.net/blogchik"><img alt="Behance" src="https://img.shields.io/badge/Behance-18181B?style=flat-square&logo=behance&logoColor=E28413"></a>
   <a href="https://dribbble.com/blogchik"><img alt="Dribbble" src="https://img.shields.io/badge/Dribbble-18181B?style=flat-square&logo=dribbble&logoColor=E28413"></a>
-  <a href="https://www.instagram.com/blogchik"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-18181B?style=flat-square&logo=instagram&logoColor=E28413"></a>
+  <a href="https://www.instagram.com/jabborov.abduroziq"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-18181B?style=flat-square&logo=instagram&logoColor=E28413"></a>
   <a href="https://www.youtube.com/c/blogchik"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-18181B?style=flat-square&logo=youtube&logoColor=E28413"></a>
   <a href="https://medium.com/@blogchik"><img alt="Medium" src="https://img.shields.io/badge/Medium-18181B?style=flat-square&logo=medium&logoColor=E28413"></a>
 </p>
